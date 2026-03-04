@@ -1,0 +1,128 @@
+body {
+    width: 100%;
+    /* Ahora se adapta al ancho que el usuario le dé al panel */
+    min-width: 300px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: #202124;
+    /* Fondo oscuro */
+    color: #e8eaed;
+    /* Texto claro */
+    padding: 16px;
+}
+
+h2 {
+    color: #e8eaed;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+    margin-bottom: 8px;
+
+}
+
+div {
+    display: flex;
+    align-items: center;
+
+}
+
+a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #e8eaed;
+    font-size: 15px;
+    gap: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.favicon {
+
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+
+}
+
+.btn-delete {
+    background: none;
+    border: none;
+    color: #9aa0a6;
+    font-size: 20px;
+    cursor: pointer;
+
+    margin-left: 3px;
+    transition: background 0.2s, color 0.2s;
+    line-height: 1;
+}
+
+.btn-delete:hover {
+
+    color: #c5b3b2;
+
+}
+
+.controles {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    /* Cambiamos flex-start por stretch para que los hijos se estiren */
+    align-items: stretch; 
+    gap: 8px;
+    margin-bottom: 15px;
+}
+.sorting {
+    display: flex;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+#search-input {
+    width: 94%;
+    flex-grow: 1;
+    padding: 8px;
+    background-color: #202124;
+    outline: none;
+    border: 1px solid #5f6368;
+    color: #c5b3b2;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+
+.botones-orden {
+    display: flex;
+    gap: 5px;
+}
+
+#sort-btn,
+#sort-date-btn,#exportBtn,#importBtn {
+
+    flex: 2;
+    padding: 8px;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    background-color: #202124;
+    color: #fff;
+    transition: all 0.2s;
+}
+
+/* Estilo para cuando un filtro está activo */
+.active {
+    background-color: #151615 !important;
+    border-color: #7aff7a !important;
+    color: #fff;
+    font-weight: bold;
+}
+

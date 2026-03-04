@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Sorting bookmarks",
+  "version": "1.0",
+  "description": "This extension allows you to sort your bookmarks alphabetically and by date.",
+  "action": {
+  "default_title": "Bookmarks",
+  "default_icon": {
+    "16": "favi.png",
+    "32": "favi.png"
+  }
+},
+"icons": {
+  "16": "favi.png",
+  "32": "favi.png",
+  "48": "favi.png",
+  "128": "favi.png"
+},
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "permissions": [
+    "bookmarks",
+    "tabs",
+    "favicon",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

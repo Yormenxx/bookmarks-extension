@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Mis Marcadores</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <h3>Todos mis marcadores</h3>
+
+    <div class="controles">
+
+        <input type="text" id="search-input" placeholder="Buscar marcador...">
+
+        <div class="sorting">
+
+            <button id="sort-btn">A-Z</button>
+
+            <button id="sort-date-btn" title="Más recientes primero">Date</button>
+            <button id="exportBtn">Export</button>
+            <button id="importBtn">Import</button>
+            <input type="file" id="importFile" accept=".json" style="display:none">
+        </div>
+
+
+    </div>
+
+    <li id="bookmarks-list">Listing bookmarks</li>
+
+
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
